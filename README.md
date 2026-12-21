@@ -19,6 +19,7 @@ I'm a passionate and enthusiastic BCA graduate interested in software developmen
 - Java
 - JavaScript
 
+
 ### Frontend Development
 - HTML5
 - CSS3
@@ -66,8 +67,6 @@ I'm a passionate and enthusiastic BCA graduate interested in software developmen
 - **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/mounika-s-n-003897315)
 - **Email:** mounika7219@gmail.com
 
----
-
 ⭐ Thanks for visiting my profile!
 <!--
 **Mounika-sn/Mounika-sn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -82,4 +81,9 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
+---->
+
+### 👀 Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=Mounika-sn&color=blueviolet&style=for-the-badge)
