@@ -49,11 +49,23 @@ I'm a passionate and enthusiastic BCA graduate interested in software developmen
 
 ### 📂 My Projects
 
-- **Personal Portfolio** – My personal portfolio website.
-- **E-Commerce Website** – Full-stack shopping application.
-- **To-Do List** – Daily task management application.
-- **Calculator** – Basic mathematical operations.
+## 📂 My Projects
 
+### 1. Personal Portfolio
+A personal website showcasing my profile, technical skills, and projects.
+[View Project](https://github.com/Mounika-sn/portfolio)
+
+### 2. E-Commerce Website
+A full-stack shopping application with product management, cart, and order placement.
+[View Project](https://github.com/Mounika-sn/E-COMMERCE-WEBSITE)
+
+### 3. To-Do List
+A task management application to add, edit, delete, and complete daily tasks.
+[View Project](https://github.com/Mounika-sn/TODO-list)
+
+### 4. Calculator
+A simple calculator supporting addition, subtraction, multiplication, and division.
+[View Project](https://github.com/Mounika-sn/Calculator1)
 
 ## 📊 GitHub Statistics
 
