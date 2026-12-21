@@ -11,9 +11,7 @@ I'm a passionate and enthusiastic BCA graduate interested in software developmen
 - 📍 Bengaluru, Karnataka, India
 - 🎯 Open to Entry-Level Software Developer Opportunities
 
-### 🛠️ Technical Skills
-
-## 🛠️ Technical Skills
+### 🛠️ Technical Skill
 
 ### Programming Languages
 - Java
@@ -49,8 +47,6 @@ I'm a passionate and enthusiastic BCA graduate interested in software developmen
 
 ### 📂 My Projects
 
-## 📂 My Projects
-
 ### 1. Personal Portfolio
 A personal website showcasing my profile, technical skills, and projects.
 [View Project](https://github.com/Mounika-sn/portfolio)
@@ -74,8 +70,6 @@ A simple calculator supporting addition, subtraction, multiplication, and divisi
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mounika-sn&layout=compact&theme=tokyonight)
 
 ### 📫 Connect With Me
-
-## 📫 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mounika--sn-181717?style=for-the-badge&logo=github)](https://github.com/Mounika-sn)
 
