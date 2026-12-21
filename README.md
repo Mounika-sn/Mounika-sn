@@ -53,6 +53,13 @@ I'm a passionate and enthusiastic BCA graduate interested in software developmen
 - **To-Do List** – Daily task management application.
 - **Calculator** – Basic mathematical operations.
 
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mounika-sn&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mounika-sn&layout=compact&theme=tokyonight)
+
 ### 📫 Connect With Me
 
 - **GitHub:** [Mounika-sn](https://github.com/Mounika-sn)
