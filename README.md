@@ -13,11 +13,38 @@ I'm a passionate and enthusiastic BCA graduate interested in software developmen
 
 ### 🛠️ Technical Skills
 
-- **Programming:** Java, JavaScript
-- **Frontend:** HTML, CSS
-- **Backend:** Java, Spring Boot
-- **Database:** MySQL
-- **Tools:** Git, GitHub, Maven, VS Code
+## 🛠️ Technical Skills
+
+### Programming Languages
+- Java
+- JavaScript
+
+### Frontend Development
+- HTML5
+- CSS3
+- JavaScript
+
+### Backend Development
+- Java
+- Spring Boot
+- REST APIs
+
+### Database
+- MySQL
+- SQL
+
+### Tools & Technologies
+- Git
+- GitHub
+- Maven
+- VS Code
+- WAMP
+
+### Core Concepts
+- Object-Oriented Programming (OOP)
+- JDBC
+- CRUD Operations
+- Responsive Web Design
 
 ### 📂 My Projects
 
