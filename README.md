@@ -75,9 +75,17 @@ A simple calculator supporting addition, subtraction, multiplication, and divisi
 
 ### 📫 Connect With Me
 
-- **GitHub:** [Mounika-sn](https://github.com/Mounika-sn)
-- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/mounika-s-n-003897315)
-- **Email:** mounika7219@gmail.com
+## 📫 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-Mounika--sn-181717?style=for-the-badge&logo=github)](https://github.com/Mounika-sn)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mounika-s-n-003897315)
+
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mounika7219@gmail.com)
+
+📍 Bengaluru, Karnataka, India
+
+💼 Open to Entry-Level Software Developer Opportunities
 
 ⭐ Thanks for visiting my profile!
 <!--
